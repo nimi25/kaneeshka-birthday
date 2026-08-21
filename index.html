@@ -20,7 +20,7 @@
 <script>
 const params=new URLSearchParams(window.location.search);const guest=params.get("name");if(guest&&guest.trim())document.getElementById("guestName").textContent=guest.trim();
 function openLetter(){document.getElementById("cover").classList.add("hidden");document.getElementById("letter").classList.remove("hidden");window.scrollTo({top:0,behavior:"smooth"})}
-function rsvp(){const guestName=document.getElementById("guestName").textContent.trim();const message="Hi Kaneeshka! "+guestName+" shall, with great pleasure, attend the occasion. See you on 29 August!";window.open("https://wa.me/?text="+encodeURIComponent(message),"_blank");showFinal()}
+function rsvp(){const message="Hi Kaneeshka! I shall, with great pleasure, attend the occasion. See you on 29 August!";window.open("https://wa.me/?text="+encodeURIComponent(message),"_blank");showFinal()}
 function showFinal(){document.getElementById("letter").classList.add("hidden");document.getElementById("final").classList.remove("hidden");window.scrollTo({top:0,behavior:"smooth"})}
 </script>
 </body></html>
